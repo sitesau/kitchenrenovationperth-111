@@ -1,0 +1,22 @@
+{
+  "wheel_id": 990,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationperth-111",
+  "project": "kitchen-renovators-perth-budget-tips-f2d693b01a7c5bd6d42ab6ad70",
+  "parent_t1_ref": "kitchenrenovationperth-157",
+  "node_role": "feeder",
+  "money_target": "kitchenrenovationperth.com.au",
+  "primary_kw": "kitchen renovators perth budget tips",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovators-perth-budget-tips-f2d693b01a7c5bd6d42ab6ad70/",
+  "tier": "T2",
+  "writeback_nonce": "97c9eec0a36bb028",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/kitchenrenovationperth-157/",
+      "anchor": "the kitchen renovators perth overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
